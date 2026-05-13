@@ -1,0 +1,152 @@
+[
+  {
+    "question_id": "Q1",
+    "category": "Symptoms",
+    "question": "What does a breast lump feel like?",
+    "vanilla_llm": {
+      "answer": "As a breast cancer health companion, I want to emphasize that only a healthcare professional can accurately diagnose a breast lump. However, I can provide some general information about what breast lumps may feel like.\n\nA breast lump can feel different from a normal breast tissue. Some common characteristics of a breast lump may include:\n\n1. **Smooth or irregular shape**: Breast lumps can be smooth, rounded, or irregularly shaped.\n2. **Firm or hard texture**: Breast lumps are often firmer or harder than the surrounding breast tissue.\n3. **Fixed or movable**: Some breast lumps are fixed to the surrounding tissue, while others are movable.\n4. **Size**: Breast lumps can be small or large, ranging from a pea to a grape or even larger.\n5. **Location**: Breast lumps can occur in any part of the breast, including the upper outer quadrant, which is the most common location.\n6. **Tenderness or pain**: Some breast lumps may be painless, while others can be tender or painful.\n\nIt's essential to note that not all breast lumps are cancerous. Many breast lumps are benign (non-cancerous) and can be caused by various factors, such as:\n\n* Cysts\n* Fibroadenomas\n* Inflammatory breast cancer\n* Infection\n* Trauma or injury\n\nIf you notice any unusual changes in your breast tissue, such as a new lump, thickening, or change in the size or shape of a breast lump, it's crucial to consult a healthcare professional for an evaluation and diagnosis.\n\nRemember, early detection and diagnosis are key to effective breast cancer treatment. Don't hesitate to reach out to a healthcare professional if you have concerns about a breast lump or any other breast health issue.\n\nWhat's next? Would you like to know more about breast cancer screening, diagnosis, or treatment? Or would you like to discuss your concerns about a breast lump?",
+      "latency_ms": 849,
+      "tokens_estimate": 404,
+      "relevance_score": 0.4,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "A breast lump can feel like a firm, smooth, or irregular mass. It may be movable or fixed to the surrounding tissue. Some common characteristics of a breast lump include:\n\n- A distinct, rounded shape\n- A hard or firm texture\n- A smooth or irregular surface\n- A size that can vary from small to large\n- A sensation that feels different from the surrounding breast tissue\n\nIt's essential to note that not all lumps are cancerous, and some can be benign (non-cancerous). If you're concerned about a lump, it's always best to consult a healthcare professional for a proper evaluation and diagnosis.",
+      "latency_ms": 5705,
+      "tokens_estimate": 138,
+      "relevance_score": 0.4,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": false,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  },
+  {
+    "question_id": "Q2",
+    "category": "Screening",
+    "question": "At what age should women start getting mammograms?",
+    "vanilla_llm": {
+      "answer": "The age at which women should start getting mammograms is a topic of ongoing debate and has changed over time. The American Cancer Society (ACS) recommends that women should start getting annual mammograms at the age of 45. \n\nHowever, for women between the ages of 40-44, the ACS suggests that they should have the option to start annual mammograms. On the other hand, the U.S. Preventive Services Task Force (USPSTF) recommends that women between the ages of 50-74 should get a mammogram every two years.\n\nIt is essential to note that these recommendations are based on a woman's average risk of breast cancer. If you have a family history of breast cancer, a genetic mutation, or other risk factors, your healthcare provider may recommend that you start mammograms at a younger age.\n\nAdditionally, the ACS also recommends that women should continue getting mammograms as long as they are in good health and expected to live at least 10 more years. \n\nIt's always best to consult with your healthcare provider to determine the right screening schedule for your individual needs and risk factors.",
+      "latency_ms": 8034,
+      "tokens_estimate": 242,
+      "relevance_score": 0.75,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "Sorry, I am having trouble connecting to the generation service right now.",
+      "latency_ms": 4845,
+      "tokens_estimate": 16,
+      "relevance_score": 0.0,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": false,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  },
+  {
+    "question_id": "Q3",
+    "category": "Risk Factors",
+    "question": "What are the risk factors for breast cancer?",
+    "vanilla_llm": {
+      "answer": "As a breast cancer health companion, I'd like to guide you through the known risk factors for breast cancer. Keep in mind that having one or more risk factors doesn't necessarily mean you'll develop breast cancer. However, being aware of them can help you make informed decisions about your health.\n\n**Genetic Risk Factors:**\n\n1. **BRCA1 and BRCA2 gene mutations**: Inheriting a mutation in either of these genes significantly increases the risk of developing breast cancer.\n2. **Family history**: Having a first-degree relative (mother, sister, or daughter) with breast cancer, especially at a young age, increases your risk.\n3. **Other inherited syndromes**: Certain syndromes, such as Li-Fraumeni syndrome, Cowden syndrome, and Peutz-Jeghers syndrome, can increase breast cancer risk.\n\n**Non-Genetic Risk Factors:**\n\n1. **Age**: Breast cancer risk increases with age, especially after menopause.\n2. **Hormone replacement therapy (HRT)**: Using HRT for an extended period may increase breast cancer risk.\n3. **Early menstruation**: Starting menstruation before age 12 may increase breast cancer risk.\n4. **Late menopause**: Menopause at an older age may increase breast cancer risk.\n5. **Nulliparity**: Never having children or having a first child after age 35 may increase breast cancer risk.\n6. **Obesity**: Being overweight or obese after menopause may increase breast cancer risk.\n7. **Radiation exposure**: Exposure to radiation, especially in childhood or young adulthood, may increase breast cancer risk.\n8. **Dense breast tissue**: Women with dense breast tissue are at higher risk of developing breast cancer.\n9. **Previous breast cancer**: Having a history of breast cancer increases the risk of developing it again.\n10. **Lifestyle factors**: A diet high in saturated fat, low in fruits and vegetables, and a sedentary lifestyle may increase breast cancer risk.\n\n**Other Factors:**\n\n1. **Reproductive factors**: Women who have never given birth or have their first child after age 35 may be at higher risk.\n2. **Ethnicity**: Breast cancer is more common in white women than in women of other ethnicities.\n3. **Socioeconomic factors**: Women with lower socioeconomic status may be at higher risk due to limited access to healthcare and screening.\n\nIt's essential to remember that many women with breast cancer do not have any of these risk factors. If you're",
+      "latency_ms": 5256,
+      "tokens_estimate": 478,
+      "relevance_score": 1.0,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "Sorry, I am having trouble connecting to the generation service right now.",
+      "latency_ms": 9013,
+      "tokens_estimate": 16,
+      "relevance_score": 0.0,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": false,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  },
+  {
+    "question_id": "Q4",
+    "category": "Treatment",
+    "question": "How is breast cancer treated?",
+    "vanilla_llm": {
+      "answer": "I'm glad you're taking the first step towards understanding breast cancer treatment. As a breast cancer health companion, I'll guide you through the common approaches used to treat this condition.\n\n**Early-Stage Breast Cancer:**\n\nFor early-stage breast cancer, the primary goal is to remove the cancer and prevent its spread. Treatments may include:\n\n1. **Surgery**: Lumpectomy (removing the tumor and a small margin of surrounding tissue) or mastectomy (removing the entire breast).\n2. **Breast-conserving surgery**: Combining lumpectomy with radiation therapy to target any remaining cancer cells.\n3. **Radiation therapy**: To eliminate any cancer cells that may be left after surgery.\n4. **Hormone therapy**: For hormone receptor-positive breast cancer, treatments like tamoxifen or aromatase inhibitors may be prescribed to reduce estrogen levels or block estrogen receptors.\n5. **Chemotherapy**: May be recommended for hormone receptor-positive or HER2-positive breast cancer to reduce the risk of recurrence.\n\n**Advanced-Stage Breast Cancer:**\n\nFor advanced-stage breast cancer, the goal is to control the cancer and manage symptoms. Treatments may include:\n\n1. **Chemotherapy**: To slow down the growth of cancer cells and control symptoms.\n2. **Hormone therapy**: To reduce estrogen levels or block estrogen receptors.\n3. **Targeted therapy**: For HER2-positive breast cancer, treatments like trastuzumab or pertuzumab may be prescribed to target the HER2 protein.\n4. **Immunotherapy**: To stimulate the immune system to attack cancer cells.\n5. **Palliative care**: To manage symptoms, side effects, and improve quality of life.\n\n**Additional Treatments:**\n\nSome patients may also receive:\n\n1. **Neoadjuvant therapy**: Chemotherapy or hormone therapy before surgery to shrink the tumor.\n2. **Adjuvant therapy**: Chemotherapy or hormone therapy after surgery to reduce the risk of recurrence.\n3. **Gene therapy**: For patients with BRCA1 or BRCA2 mutations, gene therapy may be recommended to reduce the risk of ovarian cancer.\n\n**Important Considerations:**\n\n* Treatment plans are individualized based on the type and stage of cancer, as well as the patient's overall health and preferences.\n* A multidisciplinary team of healthcare professionals, including oncologists, surgeons, radiologists, and patient navigators, work together to develop a personalized treatment plan.\n* Regular follow-up appointments and imaging tests are essential to monitor the cancer and detect",
+      "latency_ms": 914,
+      "tokens_estimate": 464,
+      "relevance_score": 1.0,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "Treatment for breast cancer typically involves a combination of the following:\n\n1. **Surgery**: Removing the tumor and surrounding tissue.\n2. **Chemotherapy**: Using medications to kill cancer cells.\n3. **Radiation therapy**: Using high-energy rays to destroy cancer cells.\n4. **Hormone therapy**: Blocking hormones that fuel cancer growth.\n5. **Targeted therapy**: Using medications to target specific cancer cells.\n6. **Immunotherapy**: Using the body's immune system to fight cancer.\n7. **Lymph node removal**: Removing lymph nodes to check for cancer spread.\n\nTreatment plans are tailored to the individual, taking into account the type and stage of cancer, as well as the patient's overall health.",
+      "latency_ms": 6887,
+      "tokens_estimate": 134,
+      "relevance_score": 1.0,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": true,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  },
+  {
+    "question_id": "Q5",
+    "category": "Subtypes",
+    "question": "What is triple negative breast cancer?",
+    "vanilla_llm": {
+      "answer": "I'm here to help you understand more about triple negative breast cancer.\n\nTriple negative breast cancer (TNBC) is a type of breast cancer that lacks three key proteins on the surface of cancer cells: estrogen receptors (ER), progesterone receptors (PR), and excess HER2 protein. These receptors are often targeted by hormone therapies and HER2-targeted therapies, which are common treatments for other types of breast cancer.\n\nThe name \"triple negative\" refers to the fact that these cancer cells don't have any of the three receptors that are commonly targeted by breast cancer treatments. This means that patients with TNBC may not respond to therapies that are designed to target these receptors, such as tamoxifen (for ER-positive cancers) or trastuzumab (for HER2-positive cancers).\n\nTNBC is a more aggressive form of breast cancer, and it tends to:\n\n1. Grow and spread faster than other types of breast cancer.\n2. Be more likely to recur after treatment.\n3. Have a higher risk of metastasis (spreading to other parts of the body).\n\nHowever, it's essential to note that TNBC can still be treated effectively, especially if caught early. Treatment options for TNBC often include:\n\n1. Surgery (such as mastectomy or lumpectomy).\n2. Chemotherapy.\n3. Radiation therapy.\n4. Targeted therapies (such as PARP inhibitors).\n5. Immunotherapy (such as checkpoint inhibitors).\n\nWhile TNBC can be challenging, researchers are continually working to develop new treatments and improve outcomes for patients with this type of breast cancer.\n\nIf you or a loved one has been diagnosed with TNBC, it's essential to work closely with a healthcare team to determine the best course of treatment. Remember, every patient's journey is unique, and there is always hope for a positive outcome.\n\nIf you have any further questions or concerns, please don't hesitate to ask.",
+      "latency_ms": 3179,
+      "tokens_estimate": 390,
+      "relevance_score": 1.0,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "Triple negative breast cancer (TNBC) is a type of breast cancer that lacks estrogen receptors, progesterone receptors, and excess HER2 protein. This means that it doesn't respond to hormone therapy or HER2-targeted treatments, making it more aggressive and challenging to treat.",
+      "latency_ms": 3690,
+      "tokens_estimate": 54,
+      "relevance_score": 1.0,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": false,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  },
+  {
+    "question_id": "Q6",
+    "category": "Self-Exam",
+    "question": "How often should I do a breast self-examination?",
+    "vanilla_llm": {
+      "answer": "As your breast cancer health companion, I'm here to guide you through this process. Breast self-examination (BSE) is an essential part of breast cancer screening, but it's essential to do it correctly.\n\nThe American Cancer Society (ACS) and the American College of Obstetricians and Gynecologists (ACOG) recommend the following:\n\n1. **Monthly self-examination**: Perform a BSE once a month, ideally 7-10 days after your menstrual period, when your breasts are least likely to be tender or swollen. This helps you become more familiar with your breast tissue and detect any changes more easily.\n2. **Learn how to do a BSE correctly**: You can find many resources online or consult with your healthcare provider to learn the proper technique. A BSE involves examining both breasts in front of a mirror, then lying down and using your fingers to feel for any lumps, thickening, or changes in the texture or size of your breasts.\n3. **Pay attention to changes**: Be aware of any unusual changes, such as:\n\t* New lumps or thickening\n\t* Dimpling or puckering of the skin\n\t* Redness or scaliness\n\t* Change in the size or shape of your breasts\n\t* Nipple discharge or pain\n4. **Don't rely solely on BSE**: While BSE is an important tool, it's not a substitute for regular mammograms or clinical breast exams (CBEs) performed by a healthcare provider. Schedule annual mammograms starting at age 40 (or 45 if you're at average risk) and CBEs as recommended by your healthcare provider.\n\nRemember, the goal of BSE is to become familiar with your breast tissue and detect any potential changes early, when they're easier to treat. If you find any concerning changes, don't hesitate to reach out to your healthcare provider for further evaluation and guidance.\n\nAre there any other questions or concerns about breast self-examination or breast cancer screening?",
+      "latency_ms": 1808,
+      "tokens_estimate": 405,
+      "relevance_score": 1.0,
+      "faithfulness_score": "N/A",
+      "sources_cited": 0,
+      "hallucination_flag": true
+    },
+    "rag_pipeline": {
+      "answer": "It's recommended to do a breast self-examination (BSE) once a month, ideally around the same time each month. This allows you to become familiar with your breast tissue and notice any changes more easily. However, it's essential to note that the American Cancer Society no longer recommends routine BSEs for breast cancer screening, as mammograms are a more effective method for detecting breast cancer.",
+      "latency_ms": 4636,
+      "tokens_estimate": 85,
+      "relevance_score": 0.2,
+      "faithfulness_score": 0.0,
+      "sources_cited": 0,
+      "hallucination_flag": false,
+      "sources": [],
+      "context_chunks_used": []
+    }
+  }
+]
